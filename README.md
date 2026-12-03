@@ -1,4 +1,24 @@
+<div align="center">
+
+<img src="data/gpushift.svg" alt="GPUShift icon" width="96" height="96" />
+
 # GPUShift
+
+**Safe GPU mode switching for Linux laptops**
+
+[![CI](https://github.com/PedroC2892/GPUShift/actions/workflows/ci.yml/badge.svg)](https://github.com/PedroC2892/GPUShift/actions/workflows/ci.yml)
+[![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
+[![Language: C17](https://img.shields.io/badge/language-C17-A8B9CC.svg?logo=c)](#dependencies)
+[![GUI: Qt 6](https://img.shields.io/badge/GUI-Qt_6-41CD52.svg?logo=qt&logoColor=white)](#dependencies)
+[![Platform: Linux](https://img.shields.io/badge/platform-Linux-lightgrey.svg)](#supported-systems)
+
+</div>
+
+<!--
+## Screenshots
+
+![GPUShift main window](docs/screenshots/main.png)
+-->
 
 GPUShift is a GPU mode manager for Linux. It detects the GPUs in the system,
 shows detailed information about them and switches between the GPU modes the
@@ -15,6 +35,20 @@ GPUShift only uses kernel interfaces (sysfs, procfs, modprobe.d, udev) and
 polkit. It works the same on any desktop environment (KDE Plasma, GNOME, Xfce,
 ...) and on Wayland and X11. It ships a command line tool (`gpushift`) and a
 Qt6 interface (`gpushift-gui`) that follows the system theme.
+
+## Contents
+
+- [Supported systems](#supported-systems)
+- [Limitations](#limitations)
+- [Dependencies](#dependencies)
+- [Building](#building)
+- [Installing](#installing)
+- [Using the CLI](#using-the-cli)
+- [What each mode changes](#what-each-mode-changes)
+- [Recovery](#recovery)
+- [Design decisions](#design-decisions)
+- [Contributing](#contributing)
+- [License](#license)
 
 ## Supported systems
 
@@ -388,6 +422,11 @@ safest, most portable and simplest option.
   style is forced; Qt picks the platform theme (Breeze, Adwaita, ...).
   Messages from the library are mapped to translatable strings in the GUI;
   the CLI stays in English.
+
+## Contributing
+
+Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before you
+open a pull request.
 
 ## License
 
